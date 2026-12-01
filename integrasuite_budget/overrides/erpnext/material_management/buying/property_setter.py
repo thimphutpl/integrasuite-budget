@@ -60,6 +60,9 @@ FIELD_PROPERTIES = [
     ("Purchase Invoice", "write_off_amount", "label", "Write Off / LD Amount", "Data"),
     ("Purchase Invoice", "write_off_cost_center", "fetch_from", "branch.cost_center", "Small Text"),
     ("Purchase Receipt", "supplier_delivery_note", "label", "Supplier Invoice No", "Data"),
+    # ERPNext ships Supplier's Primary Address and Contact section hidden; show it in the
+    # Address & Contact tab.
+    ("Supplier", "primary_address_and_contact_detail_section", "hidden", "0", "Check"),
 ]
 
 

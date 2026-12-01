@@ -1,0 +1,56 @@
+Purchase Order,Material Ordering
+Purchase Orders,Material Orderings
+Purchase Receipt,Material Receiving
+Purchase Receipts,Material Receivings
+Purchase Invoice,Supplier Bill
+Purchase Invoices,Supplier Bills
+Purchase Order Item,Material Ordering Item
+Purchase Order Item Supplied,Material Ordering Item Supplied
+Purchase Order Taxes,Material Ordering Taxes
+Purchase Receipt Item,Material Receiving Item
+Purchase Receipt Item Supplied,Material Receiving Item Supplied
+Purchase Receipt Detail,Material Receiving Detail
+Purchase Receipt No,Material Receiving No
+Purchase Invoice Item,Supplier Bill Item
+Purchase Invoice Taxes,Supplier Bill Taxes
+Purchase Invoice Advance,Supplier Bill Advance
+Landed Cost Purchase Receipt,Landed Cost Material Receiving
+Return Against Purchase Receipt,Return Against Material Receiving
+Return Against Purchase Invoice,Return Against Supplier Bill
+Reference Purchase Receipt,Reference Material Receiving
+Subcontracting Purchase Order,Subcontracting Material Ordering
+Subcontracted Purchase Order,Subcontracted Material Ordering
+Internal Purchase Order,Internal Material Ordering
+Inter Company Purchase Order,Inter Company Material Ordering
+Purchase Order Analysis,Material Ordering Analysis
+View Purchase Order Analysis,View Material Ordering Analysis
+Purchase Order Trends,Material Ordering Trends
+Purchase Receipt Trends,Material Receiving Trends
+Purchase Invoice Trends,Supplier Bill Trends
+Purchase Orders to Bill,Material Orderings to Bill
+Purchase Orders to Receive,Material Orderings to Receive
+Purchase Orders Count,Material Orderings Count
+Purchase Orders Items Overdue,Material Ordering Items Overdue
+New Purchase Orders,New Material Orderings
+New Purchase Invoice,New Supplier Bill
+Create Purchase Order,Create Material Ordering
+Create Purchase Receipt,Create Material Receiving
+Create Purchase Invoice,Create Supplier Bill
+Creating Purchase Order ...,Creating Material Ordering ...
+Creating Purchase Receipt ...,Creating Material Receiving ...
+Creating Purchase Invoices ...,Creating Supplier Bills ...
+Group by Purchase Order,Group by Material Ordering
+Please enter Purchase Receipt first,Please enter Material Receiving first
+Purchase Order already created for all Sales Order items,Material Ordering already created for all Sales Order items
+A separate Purchase Order is created for each Supplier.,A separate Material Ordering is created for each Supplier.
+Charges are updated in Purchase Receipt against each item,Charges are updated in Material Receiving against each item
+Update Billed Amount in Purchase Receipt,Update Billed Amount in Material Receiving
+Update Billed Amount in Purchase Order,Update Billed Amount in Material Ordering
+Is Purchase Order required for Purchase Invoice & Receipt creation?,Is Material Ordering required for Supplier Bill & Material Receiving creation?
+Is Purchase Receipt required for Purchase Invoice creation?,Is Material Receiving required for Supplier Bill creation?
+Incoming Bills (Purchase Invoice),Incoming Bills (Supplier Bill)
+Total Purchase Cost (via Purchase Invoice),Total Purchase Cost (via Supplier Bill)
+Set Landed Cost Based on Purchase Invoice Rate,Set Landed Cost Based on Supplier Bill Rate
+Warn for new Purchase Orders,Warn for new Material Orderings
+Warn Purchase Orders,Warn Material Orderings
+Prevent Purchase Orders,Prevent Material Orderings
